@@ -65,22 +65,9 @@ Genesis hardware (video, input, Z80, YM2612, PSG) and the enhancements. If the
 game ever jumps somewhere the recompiler missed, an interpreter runs that code,
 so it keeps working.
 
-## Testing
 
-- `tests/run_fuzz.sh`: every valid 68000 opcode, translated and compared with the
-  Musashi emulator on random register states.
-- `tests/run_features.sh ROM`: the lives fix, the rewritten visibility routines
-  against the originals, function replacement, and the slowdown measurement.
-- `tests/soak.py ROM`: random input on all four levels; also records missed code.
 
-## Limits
 
-- Levels 2-4 were tested by forcing the level number, not by playing through.
-  Bosses, bonus stages, the ending and two-player mode have had no real testing.
-- Nobody has played this by hand yet; testing was automated with screenshots,
-  and audio was checked by measurement, not by ear.
-- Video and sound timing are approximate (line-based), not cycle-exact.
-- No save states.
 
 ## Credits
 
