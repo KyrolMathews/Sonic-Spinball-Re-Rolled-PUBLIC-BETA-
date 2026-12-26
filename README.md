@@ -1,4 +1,4 @@
-# Sonic Spinball recompiled
+# Sonic Spinball Re-Rolled
 
 A PC port of Sonic Spinball (Genesis, USA), built by translating the 68000 code
 in **your own ROM** into C. No game data is included in the source; the ROM is
