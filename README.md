@@ -41,6 +41,7 @@ until you land.
 - **Prototype soundtrack:** the Sept 17 1993 prototype has the same sound driver,
   instruments and samples; 19 of the 126 sequences (music and effects) differ.
   Other prototypes with the same GEMS start-up code may also work (untested).
+- **Per-level saving:** progress is saved independently for each level.
 - **Bug fixes:**
   - Losing your last ball to certain hazards no longer wraps the count to 255.
   - Slowdown is removed (by the overclock).
